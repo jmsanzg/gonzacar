@@ -3,12 +3,13 @@
 import * as THREE from 'three'
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'
 
+const base = import.meta.env.BASE_URL
 const MODELS = {
-  hatch: '/models/hatch.glb',
-  sedan: '/models/sedan.glb',
-  sports: '/models/sports.glb',
-  hyper: '/models/hyper.glb',
-  golf: '/models/golf.glb',
+  hatch: `${base}models/hatch.glb`,
+  sedan: `${base}models/sedan.glb`,
+  sports: `${base}models/sports.glb`,
+  hyper: `${base}models/hyper.glb`,
+  golf: `${base}models/golf.glb`,
 }
 
 let templates = null
